@@ -1,0 +1,7 @@
+
+STUDENT DATA ANALYSIS REPORT
+Total Students: 5
+Average Marks: 81.0
+Highest Marks: 95
+Lowest Marks: 65
+Analysis completed successfully!
